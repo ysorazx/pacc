@@ -1,0 +1,19 @@
+[project]
+name = "pacman"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flake8>=7.4.1",
+    "mazegenerator",
+    "mypy>=2.3.1",
+    "pydantic>=2.13.5",
+    "pygame-ce>=2.5.8",
+]
+
+[tool.uv.sources]
+mazegenerator = { path = "libs/mazegenerator-2.1.0-py3-none-any.whl" }
+
+[dependency-groups]
+dev = ["pytest"]
